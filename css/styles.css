@@ -1,0 +1,176 @@
+:root {
+  --black: rgba(0, 0, 0, 0.87);
+  --grey: rgba(0, 0, 0, 0.14);
+  --shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 3px 1px -2px rgba(0, 0, 0, 0.12), 0 1px 5px 0 rgba(0, 0, 0, 0.2);
+  --xs: 1.64rem;
+  --sm: 2.28rem;
+  --md: 2.92rem;
+  --lg: 3.56rem;
+  --xl: 4.2rem;
+}
+
+/* Typography */
+
+body {
+  color: var(--black);
+  font-family: "Inter", sans-serif;
+  line-height: 1.6;
+  padding: 2rem;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+h1 {
+  font-size: var(--md);
+  margin: calc(var(--md) / 1.6) 0;
+  text-align: center;
+}
+
+h2 {
+  font-size: var(--sm);
+  margin: 3rem 1rem;
+  text-align: center;
+  width: 100%;
+}
+
+/* The third-level headings are in the cards. We'll start with our smallest heading size. */
+
+h3 {
+  font-size: var(--xs);
+  margin: calc(var(--xs) / 1.6) 0;
+}
+
+p {
+  margin: 0 0 1rem 0;
+}
+
+/* Utility Classes */
+
+.flex-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+}
+
+.inner-container {
+  margin: auto;
+  max-width: 1600px;
+}
+
+/* Header & Introductory Notes */
+
+header {
+  .inner-container {
+    max-width: 85ch;
+  }
+
+  hr {
+    background-color: var(--grey);
+    border: none;
+    height: 1px;
+    margin: 3rem 0;
+  }
+}
+
+/* Card Components */
+
+.card {
+  box-shadow: var(--shadow);
+  border-radius: 4px;
+  /* Here, we're defining a container name. This is how we'll refer to this element in our container query. */
+  container-name: card;
+  /* This define how this container determines its size. Most of the time, it'll be normal (if it's a block-level element) or inline-size (if it's inline, a flex item, or a grid item). */
+  container-type: inline-size;
+  /* In our media queries, if we have a row with an unequal number of cards in it, they will be allowed to expand and take up the remaining room. */
+  flex-grow: 1;
+  min-width: 100%;
+}
+
+/* Container Queries */
+
+@container card (min-width: 340px) {
+  h3 {
+    font-size: var(--xs);
+    margin: calc(var(--xs) / 1.6) 0;
+  }
+}
+
+@container card (min-width: 420px) {
+  h3 {
+    font-size: var(--sm);
+    margin: calc(var(--sm) / 1.6) 0;
+  }
+}
+
+@container card (min-width: 512px) {
+  h3 {
+    font-size: var(--md);
+    margin: calc(var(--md) / 1.6) 0;
+  }
+}
+
+/* We'll nest everything that belongs in the .card-header together. */
+
+.card-header {
+  position: relative;
+
+  img {
+    border-radius: 4px 4px 0 0;
+  }
+
+  .width-display {
+    background-color: var(--black);
+    border-radius: 4px;
+    color: #fff;
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin: 0;
+    padding: 0.25rem 0.5rem;
+    position: absolute;
+    right: 1rem;
+    top: 1rem;
+    z-index: 10;
+  }
+}
+
+.card-copy {
+  padding: 1rem 2rem;
+}
+
+/* Media Queries */
+
+@media screen and (min-width: 640px) {
+  h2 {
+    font-size: var(--md);
+  }
+
+  .card {
+    min-width: calc((100% / 2) - (1rem / 2));
+  }
+}
+
+@media screen and (min-width: 1080px) {
+  h2 {
+    font-size: var(--lg);
+  }
+
+  .card {
+    min-width: calc((100% / 3) - (2rem / 3));
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  h2 {
+    font-size: var(--xl);
+  }
+
+  .card {
+    min-width: calc((100% / 4) - (3rem / 4));
+  }
+}

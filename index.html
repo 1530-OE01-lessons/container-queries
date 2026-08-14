@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Additional Information -->
+    <meta name="author" content="Your Name | Username on GitHub">
+    <meta name="description" content="This website demonstrates how to use container queries alongside media queries to control the overall layout (in response to viewport size) but also precise control of content sizing.">
+
+    <title>Container Queries</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <!-- Stylesheets -->
+     <link rel="stylesheet" href="css/reset.css">
+     <link rel="stylesheet" href="css/styles.css">
+
+     <!-- Scripts -->
+     <!-- Our script today will help us visualise the size of each card component as we resize the viewport. -->
+      <script src="js/main.js" defer></script>
+</head>
+<body>
+    <header>
+        <section class="inner-container">
+            <h1>Container Queries</h1>
+                
+                <p>Container queries are a CSS feature that allow us to apply styles to an element based on the size of its <strong>containing element</strong>, rather than the viewport.</p> 
+                
+                <p>Unlike media queries, which respond to the overall screen width, container queries make it possible to adjust styles based on the specific layout constraints of a component’s parent container. This makes responsive design more modular and adaptable, especially in complex layouts where components may be used in various contexts with differing sizes.</p>
+
+                <hr>
+        </section>
+    </header>
+    <main>
+        <section class="flex-container inner-container">
+            <h2>Live Demo</h2>
+
+            <div class="card">
+                <div class="card-header">
+                    <img src="img/bear.webp" alt="Grizzly bear in the wild.">
+                    <p class="width-display"></p>
+                </div>
+                <div class="card-copy">
+                    <h3>Echo of the Wild</h3>
+                    <p>Experience the untamed spirit of the wilderness with this majestic grizzly bear, embodying resilience and strength.</p>
+                </div> <!-- end of .card-copy -->
+            </div> <!-- end of .card -->
+            
+
+            <div class="card">
+                <div class="card-header">
+                    <img src="img/butterfly.webp" alt="Butterfly on wildflowers.">
+                    <p class="width-display"></p>
+                </div>
+                <div class="card-copy">
+                    <h3>Whispers of Wings</h3>
+                    <p>A delicate brown butterfly graces a meadow of wildflowers, capturing nature's subtle beauty and elegance.</p>
+                </div> <!-- end of .card-copy -->
+            </div> <!-- end of .card -->
+
+            <div class="card">
+                <div class="card-header">
+                    <img src="img/cliffs.webp" alt="Stormy cliffs on the horizon.">
+                    <p class="width-display"></p>
+                </div>
+                <div class="card-copy">
+                    <h3>Veiled Horizons</h3>
+                    <p>Dark cliffs pierce stormy skies in a breathtaking contrast of earth and atmosphere, a scene of raw power and mystery.</p>
+                </div> <!-- end of .card-copy -->
+            </div> <!-- end of .card -->
+
+            <div class="card">
+                <div class="card-header">
+                    <img src="img/labrador.webp" alt="Chocolate lab on a misty beach.">
+                    <p class="width-display"></p>
+                </div>
+                <div class="card-copy">
+                    <h3>Companion in the Mist</h3>
+                    <p>A loyal friend watches patiently, surrounded by the serenity of a fog-covered shoreline.</p>
+                </div> <!-- end of .card-copy -->
+            </div> <!-- end of .card -->
+
+            <div class="card">
+                <div class="card-header">
+                    <img src="img/road.webp" alt="Muddy road through autumnal woods.">
+                    <p class="width-display"></p>
+                </div>
+                <div class="card-copy">
+                    <h3>Paths of Amber and Earth</h3>
+                    <p>Take the road less traveled—autumnal trees and winding paths beckon with promises of adventure.</p>
+                </div> <!-- end of .card-copy -->
+            </div> <!-- end of .card -->
+
+            <div class="card">
+                <div class="card-header">
+                    <img src="img/mountains.webp" alt="Lush mountain peaks.">
+                    <p class="width-display"></p>
+                </div>
+                <div class="card-copy">
+                    <h3>Summits of Green</h3>
+                    <p>Vibrant peaks rise against the sky, a reminder of the beauty found in untouched landscapes.</p>
+                </div> <!-- end of .card-copy -->
+            </div> <!-- end of .card -->
+
+            <div class="card">
+                <div class="card-header">
+                    <img src="img/horse.webp" alt="Horse grazing by the roadside.">
+                    <p class="width-display"></p>
+                </div>
+                <div class="card-copy">
+                    <h3>Quiet by the Wayside</h3>
+                    <p>A tranquil horse grazes, grounded and calm amidst the gentle sway of the countryside.</p>
+                </div> <!-- end of .card-copy -->
+            </div> <!-- end of .card -->
+
+            <div class="card">
+                <div class="card-header">
+                    <img src="img/cow.webp" alt="Spotted cow in autumn pastures.">
+                    <p class="width-display"></p>
+                </div>
+                <div class="card-copy">
+                    <h3>Pastures in Golden Light</h3>
+                    <p>Idyllic autumn fields and a lone cow paint a classic portrait of pastoral life.</p>
+                </div> <!-- end of .card-copy -->
+            </div> <!-- end of .card -->
+        </section>
+    </main>
+</body>
+</html>
